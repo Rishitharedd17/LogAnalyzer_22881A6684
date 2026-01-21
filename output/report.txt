@@ -1,0 +1,25 @@
+Total Requests: 50000
+Total Errors: 37310
+
+Error Frequency:
+code
+200    12690
+404    12535
+403    12393
+500    12382
+
+Top 5 Error IPs:
+ip
+192.168.1.117    177
+192.168.1.253    176
+192.168.1.148    174
+192.168.1.106    172
+192.168.1.116    171
+
+Errors by Date:
+date
+2026-01-21    37310
+
+Errors by Hour:
+hour
+10    37310
